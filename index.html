@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#12683f">
+<title>Hộ chiếu xanh du lịch số | Chư Blúk</title>
+<style>
+:root{--forest:#105b38;--green:#16834d;--leaf:#6fbf58;--lime:#d9ef9a;--cream:#fffdf2;--ink:#173d2c;--muted:#61776a;--gold:#f5c84b;--line:#dce9d8;--shadow:0 14px 35px rgba(18,75,46,.13)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f6faef;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+button,a{font:inherit}button{cursor:pointer}.topbar{position:sticky;top:0;z-index:20;background:rgba(255,255,250,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);box-shadow:0 4px 18px #123d2610}
+.navwrap{max-width:1200px;margin:auto;padding:10px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--forest);font-weight:800;line-height:1.15}.brandmark{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#d9f4c5,#a4d77d);font-size:25px;border:2px solid #fff;box-shadow:0 0 0 2px #9acb83}
+.brand small{display:block;font-size:11px;letter-spacing:.3px;color:#5a7b62;font-weight:700}.brand strong{font-size:18px}
+nav{display:flex;align-items:center;gap:5px;flex-wrap:wrap;justify-content:flex-end}nav button{border:0;background:transparent;color:#355c45;padding:10px 12px;border-radius:22px;font-size:13px;font-weight:700}nav button:hover,nav button.active{background:#e7f4df;color:var(--forest)}
+.menu-toggle{display:none;border:0;background:#e7f4df;color:var(--forest);padding:9px 12px;border-radius:12px;font-weight:bold}
+main{max-width:1200px;margin:auto;padding:22px}.page{display:none;animation:fade .35s ease}.page.active{display:block}@keyframes fade{from{opacity:.25;transform:translateY(8px)}to{opacity:1;transform:none}}
+.hero{min-height:490px;border-radius:28px;overflow:hidden;position:relative;display:flex;align-items:center;padding:clamp(28px,6vw,76px);color:white;background:linear-gradient(90deg,rgba(5,35,22,.88),rgba(9,59,34,.53) 55%,rgba(5,35,22,.12)),radial-gradient(ellipse at 78% 22%,#c5e6a4 0 5%,transparent 23%),linear-gradient(145deg,#193e2d 0%,#38794b 42%,#a9c978 72%,#284c35 100%);box-shadow:var(--shadow)}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 74% 78%,#e9f3c4 0 2%,transparent 24%),linear-gradient(160deg,transparent 44%,#142e22 45% 54%,transparent 55%);opacity:.55}
+.hero:after{content:"";position:absolute;right:-7%;bottom:-22%;width:58%;height:82%;border-radius:50% 50% 0 0;background:linear-gradient(145deg,#172e22,#355c37 45%,#101e19);box-shadow:inset 22px 8px 0 #72935a55;clip-path:polygon(0 30%,12% 15%,28% 25%,43% 4%,59% 22%,76% 0,100% 18%,100% 100%,0 100%)}
+.hero-content{position:relative;z-index:2;max-width:650px}.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#ffffff20;border:1px solid #ffffff55;border-radius:30px;padding:8px 14px;font-size:12px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase}
+.hero h1{font-size:clamp(42px,7vw,78px);line-height:.98;margin:20px 0 12px;letter-spacing:-2px;color:#ffdf55;text-shadow:0 4px 20px #061d14}.hero h2{font-size:clamp(19px,3vw,29px);margin:0 0 15px;font-weight:600}.hero p{font-size:17px;max-width:580px;color:#f1f8ed}
+.ribbon{display:inline-block;background:linear-gradient(90deg,#64b94e,#a8d96a);color:#103e28;font-weight:800;padding:10px 18px;border-radius:4px 24px 24px 4px;transform:rotate(-1deg);margin:12px 0 22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:28px;padding:13px 21px;background:linear-gradient(120deg,#17844e,#0d5c38);color:white;font-weight:800;text-decoration:none;box-shadow:0 7px 16px #0b56342a;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.07)}.btn.secondary{background:#fff;color:var(--forest);border:1px solid var(--line);box-shadow:none}.btn.gold{background:linear-gradient(120deg,#f8d65d,#e9ad29);color:#493a0c}
+.author-credit{display:flex;align-items:center;gap:15px;max-width:690px;margin:18px 26px 8px;padding:15px 20px;background:linear-gradient(110deg,#fffef4,#e9f5dc);border:1px solid #d5e7c9;border-radius:18px;box-shadow:0 8px 22px #163d2410}.author-icon{width:48px;height:48px;display:grid;place-items:center;flex:none;border-radius:15px;background:#dff0d4;font-size:25px}.author-credit strong,.author-credit span{display:block}.author-credit strong{font-size:18px;color:var(--forest)}.author-credit span{font-size:13px;color:var(--muted)}.author-credit .author-label{font-size:10px;letter-spacing:1.2px;font-weight:900;color:var(--green)}
+.quicklinks{display:grid;grid-template-columns:repeat(5,1fr);gap:13px;margin:-35px 26px 28px;position:relative;z-index:3}.quick{background:#fffef5;border:1px solid #dce9d2;border-radius:18px;padding:17px 12px;text-align:center;box-shadow:var(--shadow);cursor:pointer;transition:.2s}.quick:hover{transform:translateY(-5px)}.quick .ico{font-size:27px}.quick b{display:block;color:var(--forest);margin:4px 0}.quick span{font-size:12px;color:var(--muted)}
+.section-head{text-align:center;margin:34px auto 24px;max-width:720px}.kicker{color:var(--green);font-size:12px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase}.section-head h2{font-size:clamp(28px,4vw,40px);color:var(--forest);margin:6px 0}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}.card-art{height:185px;position:relative;display:flex;align-items:flex-end;padding:18px;color:white;overflow:hidden;background:linear-gradient(145deg,#9fc77d,#285b3b)}.card-art:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 110%,#101e17 0 32%,transparent 33%),linear-gradient(150deg,transparent 30%,#183b2c 31% 42%,transparent 43%);opacity:.9}.card-art span{position:relative;background:#087144;padding:7px 17px;border-radius:22px;font-weight:900;box-shadow:0 4px 12px #0003}.art-c3{background:linear-gradient(140deg,#9fcf87,#3f8552 55%,#183e2b)}.art-c61{background:linear-gradient(140deg,#e4bd79,#765237 48%,#263e2c)}.art-c7{background:linear-gradient(140deg,#a6d8a0,#3b7550 48%,#102e21)}.card-body{padding:19px}.card-body h3{color:var(--forest);margin:0 0 7px}.card-body p{color:var(--muted);font-size:14px;margin:0 0 15px}.textlink{color:var(--green);font-weight:800;text-decoration:none;border:0;background:none;padding:0}
+.info-strip{margin:28px 0;background:linear-gradient(110deg,#e9f5d9,#f8fbe9);border:1px solid #d7e9c6;border-radius:22px;padding:22px;display:flex;align-items:center;justify-content:space-between;gap:18px}.info-strip h3{margin:0;color:var(--forest)}.info-strip p{margin:5px 0 0;color:var(--muted)}
+.page-banner{border-radius:24px;padding:38px clamp(22px,5vw,54px);background:linear-gradient(110deg,#0f653e,#3d9957 62%,#b5d889);color:white;position:relative;overflow:hidden}.page-banner:after{content:"🌿";position:absolute;right:5%;top:8%;font-size:110px;opacity:.25}.page-banner h1{font-size:clamp(30px,5vw,48px);margin:0 0 5px}.page-banner p{margin:0;max-width:680px;color:#eff9e9}
+.passport-intro{display:grid;grid-template-columns:1fr .7fr;gap:20px;align-items:center;margin:25px 0}.passport-cover{min-height:210px;border-radius:22px;padding:25px;color:#eaf6df;background:linear-gradient(145deg,#0b5134,#137a4a 60%,#6caa54);box-shadow:var(--shadow);position:relative;overflow:hidden}.passport-cover:after{content:"🌱";position:absolute;right:20px;bottom:-12px;font-size:110px;opacity:.25}.passport-cover h2{font-size:30px;margin:8px 0 0}.passport-cover p{margin:4px 0;color:#d8edcb}.progress-card{background:white;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow)}.progress-number{font-size:36px;font-weight:900;color:var(--forest)}.progress{height:11px;border-radius:20px;background:#e7efe3;overflow:hidden;margin:9px 0}.progress>div{height:100%;width:0;background:linear-gradient(90deg,#65b74e,#17834e);transition:.3s}
+.challenge-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.challenge{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 8px 22px #163d2410}.challenge-head{display:flex;align-items:center;gap:12px}.number{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:white;font-weight:900}.challenge h3{margin:0;color:var(--forest);font-size:17px}.challenge small{color:var(--green);font-weight:700}.challenge p{font-size:14px;color:var(--muted)}.challenge label{display:block;padding:8px 10px;margin:7px 0;border:1px solid #e6eee1;border-radius:10px;font-size:14px;cursor:pointer}.challenge label:hover{background:#f1f8eb}.challenge input{accent-color:var(--green);margin-right:7px}.result{margin-top:20px;padding:18px;border-radius:16px;background:#edf7e7;display:none}.result.show{display:block}.stamps{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.stamp{border:2px dashed #a5c79a;color:#829b7c;border-radius:50%;width:76px;height:76px;display:grid;place-items:center;text-align:center;font-size:10px;font-weight:900;transform:rotate(-8deg)}.stamp.done{border:3px solid #13814a;color:#13814a;background:#e5f7dc;transform:rotate(5deg)}
+.action-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.action-card{display:flex;gap:15px;align-items:flex-start;background:white;border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:0 8px 22px #163d2410}.action-icon{width:54px;height:54px;border-radius:16px;background:#e8f5dd;display:grid;place-items:center;font-size:27px;flex:none}.action-card h3{margin:0 0 5px;color:var(--forest)}.action-card p{margin:0;color:var(--muted);font-size:14px}.pledge{margin-top:22px;background:#fff9dc;border:1px solid #efdf9b;border-radius:22px;padding:24px}.pledge h3{color:#6e5813;margin:0 0 8px}.pledge label{display:flex;gap:10px;align-items:flex-start;font-weight:700}.pledge input{margin-top:6px;accent-color:var(--green);transform:scale(1.2)}
+.ambassador-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.video-placeholder{min-height:280px;border-radius:22px;background:linear-gradient(145deg,#0b3324,#398452 60%,#a4c87b);display:grid;place-items:center;color:white;text-align:center;padding:20px}.play{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;background:#ffffff30;border:2px solid white;font-size:26px;margin:0 auto 12px}.sharebox{background:white;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow)}.sharebox h3{color:var(--forest);margin-top:0}.sharebox li{margin:10px 0;color:var(--muted)}.message{margin-top:18px;background:linear-gradient(110deg,#e5f4d8,#f7f9e8);border-radius:20px;padding:22px;text-align:center;color:var(--forest);font-weight:800;font-size:20px}
+footer{margin-top:45px;background:#0d4d32;color:#e9f4e5;padding:30px 22px;text-align:center}footer b{font-size:18px}footer p{margin:5px auto;color:#c8dfc9;font-size:13px;max-width:700px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);background:#123e2b;color:white;padding:12px 18px;border-radius:30px;opacity:0;pointer-events:none;transition:.25s;z-index:50;box-shadow:var(--shadow)}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:800px){.navwrap{flex-wrap:wrap}.menu-toggle{display:block}nav{display:none;width:100%;justify-content:flex-start}nav.open{display:flex}nav button{font-size:12px;padding:9px}.hero{min-height:440px}.quicklinks{grid-template-columns:repeat(2,1fr);margin:15px 0}.quick:last-child{grid-column:span 2}.cards{grid-template-columns:1fr}.passport-intro,.ambassador-grid{grid-template-columns:1fr}.challenge-grid,.action-grid{grid-template-columns:1fr}.info-strip{align-items:flex-start;flex-direction:column}}
+@media(max-width:460px){.author-credit{margin:14px 0 8px;padding:13px}.author-credit strong{font-size:16px}main{padding:13px}.hero{padding:25px 21px;min-height:420px}.hero p{font-size:15px}.quick{padding:13px 8px}.quick span{font-size:11px}.page-banner{padding:28px 20px}.page-banner:after{font-size:70px}.passport-cover h2{font-size:25px}}
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="navwrap">
+  <a class="brand" href="#" onclick="showPage('home');return false"><span class="brandmark">⛰️</span><span><small>HỘ CHIẾU XANH DU LỊCH SỐ</small><strong>Chư Blúk</strong></span></a>
+  <button class="menu-toggle" onclick="document.querySelector('nav').classList.toggle('open')">☰ Menu</button>
+  <nav id="nav">
+   <button class="active" data-page="home" onclick="showPage('home')">⌂ Trang chủ</button>
+   <button data-page="explore" onclick="showPage('explore')">⛰ Khám phá</button>
+   <button data-page="passport" onclick="showPage('passport')">▣ Hộ chiếu xanh</button>
+   <button data-page="action" onclick="showPage('action')">🌿 Hành động xanh</button>
+   <button data-page="ambassador" onclick="showPage('ambassador')">♧ Đại sứ du lịch</button>
+  </nav>
+ </div>
+</header>
+<main>
+<section class="page active" id="home">
+ <div class="hero"><div class="hero-content">
+  <div class="eyebrow">🌱 Khám phá di sản – Hành trình xanh</div>
+  <h1>CHƯ BLÚK</h1><h2>Hộ chiếu xanh du lịch số</h2>
+  <p>Cùng khám phá những kỳ quan hang động, tìm hiểu giá trị thiên nhiên và chung tay gìn giữ di sản quý giá.</p>
+  <div class="ribbon">Mỗi học sinh là một Đại sứ du lịch học đường</div><br>
+  <button class="btn gold" onclick="showPage('explore')">Bắt đầu hành trình <span>➜</span></button>
+  <button class="btn secondary" onclick="showPage('passport')">Mở hộ chiếu xanh</button>
+ </div></div>
+ <div class="author-credit" aria-label="Thông tin tác giả">
+  <div class="author-icon">🎓</div>
+  <div><span class="author-label">TÁC GIẢ SÁNG KIẾN</span><strong>Trần Tâm Nhi</strong><span>Lớp 7.1 · Trường THCS&amp;THPT Bắc Bình</span><span>Xã Bắc Bình, tỉnh Lâm Đồng</span></div>
+ </div>
+ <div class="quicklinks">
+  <div class="quick" onclick="showPage('home')"><div class="ico">⌂</div><b>Trang chủ</b><span>Chào mừng đến với Chư Blúk</span></div>
+  <div class="quick" onclick="showPage('explore')"><div class="ico">⛰️</div><b>Khám phá</b><span>Hành trình tìm hiểu di sản</span></div>
+  <div class="quick" onclick="showPage('passport')"><div class="ico">📘</div><b>Hộ chiếu số</b><span>Thử thách và tích dấu xanh</span></div>
+  <div class="quick" onclick="showPage('action')"><div class="ico">🌱</div><b>Hành động xanh</b><span>Bảo vệ di sản</span></div>
+  <div class="quick" onclick="showPage('ambassador')"><div class="ico">👥</div><b>Đại sứ du lịch</b><span>Lan tỏa yêu thương</span></div>
+ </div>
+ <div class="section-head"><div class="kicker">Cùng nhau tìm hiểu</div><h2>Những bí mật của Chư Blúk</h2><p>Mỗi hang động là một câu chuyện về thiên nhiên, thời gian và sự sống.</p></div>
+ <div class="cards">
+  <article class="card"><div class="card-art art-c3"><span>HANG C3</span></div><div class="card-body"><h3>Cánh cửa khám phá</h3><p>Bắt đầu hành trình tìm hiểu vẻ đẹp và những đặc điểm riêng của hang C3.</p><button class="textlink" onclick="showPage('explore')">Khám phá thêm →</button></div></article>
+  <article class="card"><div class="card-art art-c61"><span>HANG C6.1</span></div><div class="card-body"><h3>Dấu ấn thiên nhiên</h3><p>Tìm hiểu cấu trúc hang động và những giá trị tự nhiên cần được gìn giữ.</p><button class="textlink" onclick="showPage('explore')">Khám phá thêm →</button></div></article>
+  <article class="card"><div class="card-art art-c7"><span>HANG C7</span></div><div class="card-body"><h3>Hành trình kỳ bí</h3><p>Khám phá hang C7 với chiều dài được giới thiệu trong dự án là hơn 1.067 m.</p><button class="textlink" onclick="showPage('explore')">Khám phá thêm →</button></div></article>
+ </div>
+ <div class="info-strip"><div><h3>💚 Cùng khám phá kỳ quan thiên nhiên Chư Blúk</h3><p>Và chung tay bảo vệ di sản quý giá của chúng ta!</p></div><button class="btn" onclick="showPage('passport')">Tham gia thử thách →</button></div>
+</section>
+
+<section class="page" id="explore">
+ <div class="page-banner"><h1>⛰ Khám phá Chư Blúk</h1><p>Những bí mật của di sản – Tìm hiểu giá trị địa chất, sinh học, khảo cổ và cảnh quan thiên nhiên.</p></div>
+ <div class="section-head"><div class="kicker">Ba điểm dừng khám phá</div><h2>Hành trình qua những hang động</h2><p>Thông tin giới thiệu có thể được bổ sung bằng hình ảnh, video và tư liệu đã kiểm chứng.</p></div>
+ <div class="cards">
+  <article class="card"><div class="card-art art-c3"><span>HANG C3</span></div><div class="card-body"><h3>Cánh cửa khám phá</h3><p>Giới thiệu hình ảnh, đặc điểm nổi bật, cảnh quan và những lưu ý khi tham quan hang C3.</p><p><b>Gợi ý tìm hiểu:</b> Hang được hình thành như thế nào? Cần chuẩn bị gì khi tham quan?</p></div></article>
+  <article class="card"><div class="card-art art-c61"><span>HANG C6.1</span></div><div class="card-body"><h3>Dấu ấn thiên nhiên</h3><p>Tìm hiểu đặc điểm địa chất, dấu vết hoạt động núi lửa và cảnh quan tự nhiên của hang.</p><p><b>Gợi ý tìm hiểu:</b> Vì sao cần bảo vệ cấu trúc đá trong hang?</p></div></article>
+  <article class="card"><div class="card-art art-c7"><span>HANG C7</span></div><div class="card-body"><h3>Hành trình kỳ bí</h3><p>Hang C7 được giới thiệu với chiều dài hơn 1.067 m, gắn với các giá trị địa chất, sinh học và dấu tích khảo cổ quý giá.</p><p><b>Gợi ý tìm hiểu:</b> Vì sao hang động cần được bảo tồn nguyên trạng?</p></div></article>
+ </div>
+ <div class="info-strip"><div><h3>🔎 Em đã sẵn sàng trở thành nhà khám phá?</h3><p>Thử sức với những câu hỏi trong Hộ chiếu xanh du lịch số.</p></div><button class="btn" onclick="showPage('passport')">Đến hộ chiếu xanh →</button></div>
+ <p style="font-size:12px;color:#718276">Lưu ý biên tập: Giá trị khoa học, chiều dài hang, sinh vật và dấu tích khảo cổ cần được đối chiếu với tài liệu chuyên môn hoặc cơ quan quản lý di sản trước khi công bố. Chỉ tham quan theo hướng dẫn và quy định an toàn.</p>
+</section>
+
+<section class="page" id="passport">
+ <div class="page-banner"><h1>📘 Hộ chiếu xanh du lịch số</h1><p>Chư Blúk – 4 thử thách. Học – Khám phá – Hành động xanh. Hãy hoàn thành các câu hỏi để nhận dấu hộ chiếu của em!</p></div>
+ <div class="passport-intro">
+  <div class="passport-cover"><div style="font-size:12px;letter-spacing:2px;font-weight:800">GREEN TRAVEL PASSPORT</div><h2>HỘ CHIẾU XANH</h2><p>CHƯ BLÚK · ĐẠI SỨ DU LỊCH HỌC ĐƯỜNG</p><div style="font-size:44px;margin-top:18px">🌿 🏞️ 🌱</div></div>
+  <div class="progress-card"><div class="kicker">Tiến trình của em</div><div class="progress-number"><span id="score">0</span>/4 dấu xanh</div><div class="progress"><div id="progressbar"></div></div><p id="progressText" style="color:var(--muted);font-size:14px">Hãy trả lời các câu hỏi để bắt đầu hành trình.</p><div class="stamps"><div class="stamp" id="stamp1">🔎<br>NHÀ KHÁM PHÁ</div><div class="stamp" id="stamp2">🌍<br>DU LỊCH CÓ TRÁCH NHIỆM</div><div class="stamp" id="stamp3">🦋<br>BẢO VỆ SỰ SỐNG</div><div class="stamp" id="stamp4">🌱<br>ĐẠI SỨ XANH</div></div></div>
+ </div>
+ <div class="section-head"><div class="kicker">Thử thách tương tác</div><h2>Chinh phục 4 dấu xanh</h2><p>Chọn một đáp án cho mỗi câu hỏi, sau đó nhấn “Kiểm tra hộ chiếu”.</p></div>
+ <div class="challenge-grid">
+  <div class="challenge"><div class="challenge-head"><span class="number">1</span><div><small>THỬ THÁCH 1</small><h3>Nhà khám phá di sản</h3></div></div><p>Hang động Chư Blúk có thể lưu giữ những nhóm giá trị nào?</p><label><input type="radio" name="q1" value="a"> Chỉ có giá trị giải trí</label><label><input type="radio" name="q1" value="b"> Địa chất, sinh học và khảo cổ</label><label><input type="radio" name="q1" value="c"> Chỉ có giá trị thương mại</label></div>
+  <div class="challenge"><div class="challenge-head"><span class="number">2</span><div><small>THỬ THÁCH 2</small><h3>Du lịch có trách nhiệm</h3></div></div><p>Hành động nào thể hiện trách nhiệm của du khách?</p><label><input type="radio" name="q2" value="a"> Khắc tên lên vách đá</label><label><input type="radio" name="q2" value="b"> Bỏ lại rác sau chuyến đi</label><label><input type="radio" name="q2" value="c"> Đi theo hướng dẫn, không xả rác</label></div>
+  <div class="challenge"><div class="challenge-head"><span class="number">3</span><div><small>THỬ THÁCH 3</small><h3>Bảo vệ sự sống</h3></div></div><p>Vì sao không nên bắt hoặc làm tổn hại sinh vật trong hang?</p><label><input type="radio" name="q3" value="a"> Vì sinh vật góp phần duy trì hệ sinh thái</label><label><input type="radio" name="q3" value="b"> Vì sinh vật không có vai trò gì</label><label><input type="radio" name="q3" value="c"> Vì có thể mang chúng về làm kỷ niệm</label></div>
+  <div class="challenge"><div class="challenge-head"><span class="number">4</span><div><small>THỬ THÁCH 4</small><h3>Đại sứ xanh</h3></div></div><p>Em có thể góp phần lan tỏa du lịch xanh bằng cách nào?</p><label><input type="radio" name="q4" value="a"> Chia sẻ thông tin chưa kiểm chứng</label><label><input type="radio" name="q4" value="b"> Làm poster, video tuyên truyền đúng thông tin</label><label><input type="radio" name="q4" value="c"> Khuyến khích mọi người lấy đá trong hang</label></div>
+ </div>
+ <div style="text-align:center;margin:24px 0"><button class="btn" onclick="checkPassport()">✓ Kiểm tra hộ chiếu</button> <button class="btn secondary" onclick="resetPassport()">Làm lại</button></div>
+ <div class="result" id="quizResult" aria-live="polite"></div>
+ <div class="info-strip"><div><h3>📌 Dùng trong hoạt động thực tế</h3><p>Có thể thay bộ câu hỏi mẫu bằng Google Forms để thu thập câu trả lời và thống kê kết quả của học sinh.</p></div><a class="btn secondary" href="https://forms.google.com" target="_blank" rel="noopener">Mở Google Forms ↗</a></div>
+</section>
+
+<section class="page" id="action">
+ <div class="page-banner"><h1>🌿 Hành động xanh</h1><p>Chung tay bảo vệ Chư Blúk – Những việc làm nhỏ, ý nghĩa lớn!</p></div>
+ <div class="section-head"><div class="kicker">Từ nhận thức đến hành động</div><h2>4 việc làm của Đại sứ xanh</h2><p>Mỗi học sinh đều có thể góp phần gìn giữ di sản bằng những hành động thiết thực.</p></div>
+ <div class="action-grid">
+  <article class="action-card"><div class="action-icon">🧹</div><div><h3>1. Không xả rác</h3><p>Giữ gìn vệ sinh, hạn chế nhựa dùng một lần và bỏ rác đúng nơi quy định.</p></div></article>
+  <article class="action-card"><div class="action-icon">🪨</div><div><h3>2. Không làm tổn hại hang</h3><p>Không khắc vẽ, lấy đá, bẻ cấu trúc tự nhiên hoặc làm ảnh hưởng đến sinh vật.</p></div></article>
+  <article class="action-card"><div class="action-icon">📣</div><div><h3>3. Lan tỏa thông điệp</h3><p>Tạo poster, video, infographic hoặc bài viết tuyên truyền bảo vệ di sản.</p></div></article>
+  <article class="action-card"><div class="action-icon">👩‍👩‍👧‍👦</div><div><h3>4. Thành lập nhóm Đại sứ xanh</h3><p>Cùng tìm hiểu, chia sẻ kiến thức và tham gia hoạt động bảo vệ môi trường phù hợp.</p></div></article>
+ </div>
+ <div class="pledge"><h3>💚 CAM KẾT XANH CỦA EM</h3><p>Đánh dấu những việc em đồng ý thực hiện:</p>
+  <label><input type="checkbox" class="pledgecheck"> Em không xả rác và hạn chế đồ nhựa dùng một lần.</label>
+  <label><input type="checkbox" class="pledgecheck"> Em không khắc vẽ, lấy đá hoặc làm tổn hại hang động.</label>
+  <label><input type="checkbox" class="pledgecheck"> Em tôn trọng sinh vật và cảnh quan tự nhiên.</label>
+  <label><input type="checkbox" class="pledgecheck"> Em chia sẻ thông tin đúng và lan tỏa du lịch có trách nhiệm.</label>
+  <div style="margin-top:16px"><button class="btn" onclick="makePledge()">🌱 Xác nhận cam kết</button></div><p id="pledgeMsg" style="font-weight:700;color:var(--forest)" aria-live="polite"></p>
+ </div>
+</section>
+
+<section class="page" id="ambassador">
+ <div class="page-banner"><h1>👥 Mỗi học sinh là một Đại sứ du lịch học đường</h1><p>Cùng khám phá – Cùng bảo vệ – Cùng lan tỏa tình yêu Chư Blúk.</p></div>
+ <div class="section-head"><div class="kicker">Góc sáng tạo học sinh</div><h2>Tiếng nói của những Đại sứ xanh</h2><p>Nơi giới thiệu sản phẩm truyền thông và hoạt động của học sinh.</p></div>
+ <div class="ambassador-grid">
+  <div class="video-placeholder"><div><div class="play">▶</div><b>GÓC VIDEO CHƯ BLÚK</b><p style="max-width:360px;font-size:13px">Thay khu vực này bằng video giới thiệu di sản hoặc sản phẩm do học sinh thực hiện.</p><button class="btn secondary" onclick="showToast('Hãy chỉnh sửa mã HTML để thêm liên kết video YouTube của lớp.')">Thêm video</button></div></div>
+  <div class="sharebox"><h3>📷 Góc chia sẻ</h3><ul><li>Bài viết, infographic giới thiệu di sản</li><li>Video tuyên truyền du lịch có trách nhiệm</li><li>Hình ảnh hoạt động xanh tại trường</li><li>Sản phẩm học tập và thông điệp của học sinh</li></ul><button class="btn" onclick="showToast('Bạn có thể bổ sung liên kết Padlet hoặc Google Drive tại đây.')">Gửi sản phẩm</button></div>
+ </div>
+ <div class="message">🌱 “Hãy cùng chung tay bảo vệ để di sản mãi xanh trong tương lai!” 🌱</div>
+ <div class="info-strip"><div><h3>Lan tỏa vì một Chư Blúk xanh!</h3><p>Một hành động nhỏ của mỗi học sinh – một thay đổi tích cực cho di sản.</p></div><button class="btn" onclick="showPage('action')">Tôi chọn hành động xanh →</button></div>
+</section>
+</main>
+<footer><b>🌿 HỘ CHIẾU XANH DU LỊCH SỐ – CHƯ BLÚK</b><p>Khám phá di sản · Hành trình xanh · Mỗi học sinh là một Đại sứ du lịch học đường</p><p style="margin-top:14px;color:#f4e9ae;font-weight:800">TÁC GIẢ: TRẦN TÂM NHI · LỚP 7.1</p><p>Trường THCS&amp;THPT Bắc Bình · Xã Bắc Bình, tỉnh Lâm Đồng</p><p style="opacity:.8">Website mẫu phục vụ hoạt động giáo dục. Hãy bổ sung tư liệu, hình ảnh có bản quyền phù hợp và kiểm chứng thông tin trước khi xuất bản.</p></footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+function showPage(id){
+ document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));
+ document.querySelector('nav').classList.remove('open');
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2800)}
+function checkPassport(){
+ const answers={q1:'b',q2:'c',q3:'a',q4:'b'};let score=0,missing=[];
+ for(let i=1;i<=4;i++){const chosen=document.querySelector('input[name="q'+i+'"]:checked');if(!chosen){missing.push(i)}else if(chosen.value===answers['q'+i]){score++;document.getElementById('stamp'+i).classList.add('done')}else{document.getElementById('stamp'+i).classList.remove('done')}}
+ if(missing.length){showToast('Em hãy trả lời đủ 4 câu hỏi nhé!');return}
+ document.getElementById('score').textContent=score;document.getElementById('progressbar').style.width=(score/4*100)+'%';
+ document.getElementById('progressText').textContent=score===4?'Xuất sắc! Em đã nhận đủ 4 dấu xanh.':`Em đạt ${score}/4 câu đúng. Hãy đọc lại nội dung và thử sức lần nữa nhé!`;
+ const r=document.getElementById('quizResult');r.classList.add('show');
+ r.innerHTML=score===4?'<b>🎉 Chúc mừng Đại sứ xanh!</b><p>Em đã hoàn thành cả 4 thử thách và nhận đủ dấu hộ chiếu.</p><button class="btn" onclick="window.print()">In hộ chiếu / Lưu PDF</button>':`<b>Em đã hoàn thành bài thử thách!</b><p>Số câu trả lời đúng: <b>${score}/4</b>. Những dấu xanh tương ứng với câu trả lời đúng đã được ghi nhận. Em có thể làm lại để hoàn thiện hộ chiếu.</p>`;
+}
+function resetPassport(){document.querySelectorAll('#passport input[type=radio]').forEach(x=>x.checked=false);for(let i=1;i<=4;i++)document.getElementById('stamp'+i).classList.remove('done');document.getElementById('score').textContent='0';document.getElementById('progressbar').style.width='0';document.getElementById('progressText').textContent='Hãy trả lời các câu hỏi để bắt đầu hành trình.';document.getElementById('quizResult').classList.remove('show')}
+function makePledge(){const checks=[...document.querySelectorAll('.pledgecheck')];const n=checks.filter(c=>c.checked).length;const msg=document.getElementById('pledgeMsg');msg.textContent=n===4?'🌟 Tuyệt vời! Em đã chọn thực hiện đầy đủ 4 cam kết xanh.':`Em đã chọn ${n}/4 cam kết. Hãy tiếp tục bổ sung những hành động xanh nhé!`}
+</script>
+</body>
+</html>
